@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CurrículoPro - Currículos Profissionais</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Header -->
+  <header class="bg-blue-600 text-white p-6">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">CurrículoPro</h1>
+      <a href="#comprar" class="bg-white text-blue-600 px-4 py-2 rounded-xl font-semibold">Criar meu currículo</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <h2 class="text-4xl font-bold mb-4">Crie um currículo profissional e aumente suas chances de emprego</h2>
+      <p class="mb-6 text-lg">Nós criamos currículos modernos, revisados e prontos para vagas no Brasil e no exterior.</p>
+      <a href="#planos" class="bg-blue-600 text-white px-6 py-3 rounded-2xl text-lg">Ver planos</a>
+    </div>
+    <div class="bg-white shadow-xl rounded-2xl p-6">
+      <p class="text-center text-gray-500">Prévia do currículo</p>
+      <div class="mt-4 h-64 bg-gray-100 rounded-xl flex items-center justify-center">PDF</div>
+    </div>
+  </section>
+
+  <!-- Planos -->
+  <section id="planos" class="bg-white py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center mb-10">Planos</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="border rounded-2xl p-6 text-center shadow">
+          <h4 class="text-xl font-bold mb-2">Básico</h4>
+          <p class="text-3xl font-bold mb-4">R$29</p>
+          <ul class="mb-6 text-sm space-y-2">
+            <li>✔ Currículo simples</li>
+            <li>✔ PDF</li>
+          </ul>
+          <button class="bg-blue-600 text-white px-4 py-2 rounded-xl">Comprar</button>
+        </div>
+        <div class="border-2 border-blue-600 rounded-2xl p-6 text-center shadow-xl">
+          <h4 class="text-xl font-bold mb-2">Profissional</h4>
+          <p class="text-3xl font-bold mb-4">R$59</p>
+          <ul class="mb-6 text-sm space-y-2">
+            <li>✔ Currículo moderno</li>
+            <li>✔ Revisão profissional</li>
+            <li>✔ PDF + Word</li>
+          </ul>
+          <button class="bg-blue-600 text-white px-4 py-2 rounded-xl">Comprar</button>
+        </div>
+        <div class="border rounded-2xl p-6 text-center shadow">
+          <h4 class="text-xl font-bold mb-2">Premium</h4>
+          <p class="text-3xl font-bold mb-4">R$99</p>
+          <ul class="mb-6 text-sm space-y-2">
+            <li>✔ Currículo + LinkedIn</li>
+            <li>✔ Atendimento personalizado</li>
+            <li>✔ PDF + Word</li>
+          </ul>
+          <button class="bg-blue-600 text-white px-4 py-2 rounded-xl">Comprar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulário -->
+  <section id="comprar" class="max-w-4xl mx-auto px-6 py-16">
+    <h3 class="text-3xl font-bold mb-6 text-center">Envie seus dados</h3>
+    <form class="bg-white shadow-xl rounded-2xl p-6 space-y-4">
+      <input type="text" placeholder="Nome completo" class="w-full border p-3 rounded-xl" />
+      <input type="email" placeholder="E-mail" class="w-full border p-3 rounded-xl" />
+      <textarea placeholder="Experiência profissional" class="w-full border p-3 rounded-xl h-32"></textarea>
+      <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-2xl text-lg">Pagar e enviar</button>
+      <div class="text-center text-sm text-gray-600 mt-4">
+        <p class="font-semibold">Pagamento via Pix</p>
+        <p class="mt-1">Chave Pix:</p>
+        <p class="font-bold text-lg text-blue-600">05446522230</p>
+        <p class="text-xs text-gray-500 mt-2">Após o pagamento, envie o comprovante junto com seus dados.</p>
+      </div>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white p-6 text-center">
+    <p>© 2026 CurrículoPro. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
